@@ -1,34 +1,60 @@
 ﻿# Hi, I'm Mert Buğra Filinta 👋
 
-**Computer Engineering Student** at **Malatya Turgut Özal University**  
-Focused on **Python Engineering**, **Applied Machine Learning & Computer Vision**, **Developer Tooling**, and **Interactive Web Applications**.
+Computer Engineering student at **Malatya Turgut Özal University**. I build small, measured tools in **Python**: computer vision and ML, Turkish NLP, developer tooling, and browser games.
 
-[![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-ML-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
-[![OpenCV](https://img.shields.io/badge/OpenCV-Computer_Vision-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
-[![Pytest](https://img.shields.io/badge/Tested_with-Pytest-0A9EDC?logo=pytest&logoColor=white)](https://docs.pytest.org/)
-[![GitHub Actions](https://img.shields.io/badge/CI-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)
+I like projects that answer a concrete question with numbers: *how accurate is it on real data, how fast is it, and what does it cost compared to the obvious alternative?*
 
----
-
-### Featured Engineering Projects
-
-| Project | Domain | Highlights |
-| :--- | :--- | :--- |
-| **[steel-surface-inspector](https://github.com/mert-filinta-dev/steel-surface-inspector)** | Computer Vision & ML | Classical CV + SVM defect classification and localization pipeline for industrial steel inspection |
-| **[readme-radar](https://github.com/mert-filinta-dev/readme-radar)** | Developer Tooling / CLI | Zero-dependency CLI auditing repository health (README, license, tests, CI, topics) locally or via GitHub |
-| **[turkce-destek-siniflandirici](https://github.com/mert-filinta-dev/turkce-destek-siniflandirici)** | Turkish NLP | Pure-Python Naive Bayes classifier built from scratch predicting ticket category and urgency |
-| **[yildiz-avcisi](https://github.com/mert-filinta-dev/yildiz-avcisi)** • **[Live Demo](https://mert-filinta-dev.github.io/yildiz-avcisi/)** | Web / HTML5 Canvas | Zero-dependency 60 FPS arcade game featuring procedural Web Audio, power-ups, achievements, and mobile touch |
-| **[python-log-analyzer](https://github.com/mert-filinta-dev/python-log-analyzer)** | Systems & Observability | Server/application log parser surfacing error patterns, frequency distributions, and anomalies |
-| **[bbc-turkce-scraper](https://github.com/mert-filinta-dev/bbc-turkce-scraper)** | Data Engineering | Structured news scraping pipeline exporting clean Turkish JSON/CSV datasets |
-| **[Algorithm-Analysis-2025](https://github.com/mert-filinta-dev/Algorithm-Analysis-2025)** | CS Fundamentals | Classic sorting, graph, and dynamic programming implementations in Python with complexity benchmarks |
+[![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)](https://scikit-learn.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![pytest](https://img.shields.io/badge/pytest-0A9EDC?logo=pytest&logoColor=white)](https://docs.pytest.org/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/features/actions)
 
 ---
 
-### Technical Stack & Practices
-- **Languages:** Python, JavaScript (ES6+), HTML5 / CSS3, SQL, PowerShell
-- **Libraries & Tools:** NumPy, Scikit-Learn, OpenCV, BeautifulSoup4, Pytest, Git, GitHub Actions
-- **Engineering Habits:** Automated `pytest` test suites, CI workflows on push/PR, zero-dependency CLI design, clean modular packaging
+## ⭐ Featured
 
-📫 **Academic Contact:** `24242401032@ozal.edu.tr`
+### [steel-surface-inspector](https://github.com/mert-filinta-dev/steel-surface-inspector) · Computer Vision & ML
+
+Classifies and localizes defects on hot-rolled steel using handcrafted features (uniform LBP, gradient orientation, intensity) and an SVM, as a CPU-only alternative to a CNN.
+
+| On NEU-CLS (1,800 real images) | This project | ResNet18 (fine-tuned) |
+|---|---:|---:|
+| Macro-F1 | 0.989 | 0.994 |
+| Latency per image (CPU) | **6 ms** | 20 ms |
+| Model size | **0.28 MB** | ~45 MB |
+
+Also includes a feature ablation and a region detector evaluated on held-out images (localization F1 0.03 → 0.39).
+
+### [turkce-destek-siniflandirici](https://github.com/mert-filinta-dev/turkce-destek-siniflandirici) · Turkish NLP
+
+Sorts Turkish customer-support messages into 6 categories and flags their urgency. Multinomial Naive Bayes written from scratch, with Turkish-aware lowercasing and prefix stemming. Based on my year of Turkish/English support work at a crypto exchange.
+
+### [yildiz-avcisi](https://github.com/mert-filinta-dev/yildiz-avcisi) · [▶ Play in the browser](https://mert-filinta-dev.github.io/yildiz-avcisi/)
+
+Zero-dependency HTML5 Canvas arcade game with procedural Web Audio sound, power-ups, combos, achievements and touch controls.
+
+---
+
+## More projects
+
+| Project | What it does |
+|---|---|
+| [readme-radar](https://github.com/mert-filinta-dev/readme-radar) | Zero-dependency CLI that scores a repo's first impression (README, license, tests, CI, topics), locally or on GitHub |
+| [python-log-analyzer](https://github.com/mert-filinta-dev/python-log-analyzer) | Log parser that reports severity counts, error rate, top error signatures and client IPs; can fail a CI run above an error threshold |
+| [bbc-turkce-scraper](https://github.com/mert-filinta-dev/bbc-turkce-scraper) | Collects BBC Türkçe articles into clean JSON/CSV datasets |
+| [Algorithm-Analysis-2025](https://github.com/mert-filinta-dev/Algorithm-Analysis-2025) | Sorting, graph and dynamic-programming algorithms with unit tests and runtime benchmarks |
+
+All Python projects ship with a `pytest` suite that runs on GitHub Actions.
+
+---
+
+## Tools
+
+**Languages:** Python, JavaScript, HTML/CSS, SQL
+**ML & CV:** NumPy, scikit-learn, OpenCV, PyTorch
+**Practice:** pytest, GitHub Actions, Git, BeautifulSoup
+
+📫 `24242401032@ozal.edu.tr`
