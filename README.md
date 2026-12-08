@@ -32,6 +32,9 @@ Also includes a feature ablation and a region detector evaluated on held-out ima
 
 Sorts Turkish customer-support messages into 6 categories and flags their urgency. Multinomial Naive Bayes written from scratch, with Turkish-aware lowercasing and prefix stemming. Based on my year of Turkish/English support work at a crypto exchange.
 
+### [neon-merge-defense](https://github.com/mert-filinta-dev/neon-merge-defense) · [▶ Play in the browser](https://mert-filinta-dev.github.io/neon-merge-defense/)
+
+Zero-dependency HTML5 Canvas merge & idle tower defense game (~75 KB single file) with 12 evolving turret tiers, procedural synthwave Web Audio music, boss waves, rolling quests, offline earnings, Cyber Ascension prestige, and CrazyGames SDK v3 integration.
 ### [yildiz-avcisi](https://github.com/mert-filinta-dev/yildiz-avcisi) · [▶ Play in the browser](https://mert-filinta-dev.github.io/yildiz-avcisi/)
 
 Zero-dependency HTML5 Canvas arcade game with procedural Web Audio sound, power-ups, combos, achievements and touch controls.
