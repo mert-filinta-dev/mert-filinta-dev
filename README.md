@@ -11,6 +11,7 @@ Mostly writing Python (OpenCV, scikit-learn, PyTorch, pytest) and zero-dependenc
 - **[scikit-learn/scikit-learn#35645](https://github.com/scikit-learn/scikit-learn/issues/35645)** — Cross-platform reproduction verification on Windows 11 / Python 3.14
 
 #### Featured projects
+- **[tr-en-lqa-guard](https://github.com/mert-filinta-dev/tr-en-lqa-guard)** *(NEW)* — Zero-dependency Turkish ↔ English Localization QA & AI output auditor (placeholders, HTML tags, URLs, Turkish `İ/ı` casing, glossary enforcement, MQM scoring, CI exit codes, 24 tests, `SKILL.md` ready).
 - **[turkce-destek-siniflandirici](https://github.com/mert-filinta-dev/turkce-destek-siniflandirici)** — Zero-dependency Naive Bayes ticket triage for Turkish crypto-support messages (6 categories + urgency), with explicit `İ/ı` folding and prefix stemming.
 - **[steel-surface-inspector](https://github.com/mert-filinta-dev/steel-surface-inspector)** — Classical CV baseline (uniform LBP + gradient orientation + RBF-SVM) vs. fine-tuned ResNet18 on NEU-CLS (0.989 F1 at 6 ms CPU vs. 0.994 at 20 ms).
 - **[readme-radar](https://github.com/mert-filinta-dev/readme-radar)** — Zero-dependency CLI that audits repo first-impression health (README, tests, CI, license, topics) locally or via GitHub API.
